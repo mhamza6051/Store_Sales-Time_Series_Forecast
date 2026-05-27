@@ -1,0 +1,15 @@
+# Competition data — download from Kaggle (train.csv exceeds GitHub's 100MB limit)
+data/
+
+# Project tooling (not part of the published repo)
+SPEC.md
+_build_nb.py
+*.bak
+
+# Working artifacts
+submission_v*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
