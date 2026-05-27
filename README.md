@@ -67,8 +67,6 @@ leaks into the features.
 ```
 .
 ├── store_sales.ipynb     # Full pipeline: EDA → features → models → submission
-├── _build_nb.py          # Generator that produces store_sales.ipynb
-├── SPEC.md               # Problem statement and design specification
 ├── submission.csv        # Final predictions (id, sales)
 ├── data/                 # Competition CSVs (see below)
 └── README.md
